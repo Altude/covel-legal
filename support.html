@@ -42,7 +42,7 @@ th{color:var(--sec);font-weight:600}
 .js table,.js tbody,.js tr,.js td{display:block}
 .js td{padding:0 0 8px}
 .js td:last-child{padding:0}
-.js td::before{content:attr(data-h);display:block;font-size:13px;line-height:18px;font-weight:600;color:var(--sec)}
+.js td/before{content:attr(data-h);display:block;font-size:13px;line-height:18px;font-weight:600;color:var(--sec)}
 footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-size:15px;line-height:22px;color:var(--sec)}
 @media(min-width:720px){.wrap{padding:0 32px 80px}h1{font-size:44px;line-height:52px;margin-top:40px}}
 @media(prefers-reduced-motion:reduce){a{transition:none}}
@@ -81,7 +81,7 @@ if(location.hash=='#business'&&l=='en'){var e=document.getElementById('business-
 <h2>시작하기</h2>
 <p><strong>노트는 어떻게 쓰나요?</strong> 아래 연필 버튼을 누르고 "치과 내일 오후 3시"처럼 한 문장을 쓴 뒤 저장하세요. 날짜, 시간, 알림을 맞추고 노트를 정리해요. 틀린 부분은 눌러서 고치세요.</p>
 <p><strong>음성으로 쓰려면?</strong> 연필 버튼을 길게 누르고 마이크로 옮기세요. 마이크와 음성 인식을 허용해 주세요. 언어는 계정 &gt; 캡처 &gt; 음성 언어에서 골라요.</p>
-<p><strong>:: 명령어가 뭐예요?</strong> 노트에 ::와 단어를 쓰세요. ::flight(체크인, 공항 알림), ::leave(Apple 지도 이동 시간으로 출발 알림, 노트에 장소 필요), ::bill(매달, 3일 전과 당일), ::meds(약 시간), ::park(기둥 표지판 사진과 주차 위치), ::expire(기한이 지나면 지워지는 노트). 예: ::meds-{8am,9pm}.</p>
+<p><strong>:: 명령어가 뭐예요?</strong> 노트에 /와 단어를 쓰세요. /flight(체크인, 공항 알림), /leave(Apple 지도 이동 시간으로 출발 알림, 노트에 장소 필요), /bill(매달, 3일 전과 당일), /meds(약 시간), /park(기둥 표지판 사진과 주차 위치), /expire(기한이 지나면 지워지는 노트). 예: /meds-{8am,9pm}.</p>
 <p><strong>계정 화면은?</strong> 오늘 또는 라이브러리 오른쪽 위의 계정 버튼이에요.</p>
 <h2>구독, 무료 체험, 구매</h2>
 <p><strong>무엇이 포함되나요?</strong> 모든 기능이요. 기능별 구분이 없어요. 무료 체험으로 시작하고, 이후 연 22,000원, 월 3,300원 중 하나로 이어지거나, 평생 이용 59,900원을 한 번 결제할 수 있어요(평생 이용은 체험 없음). 가격은 국가마다 다를 수 있고, 체험 기간과 체험 종료일, 이후 가격은 결제 전에 구매 화면에 표시돼요.</p>
@@ -97,10 +97,10 @@ if(location.hash=='#business'&&l=='en'){var e=document.getElementById('business-
 <p><strong>Mac에서도 같은 노트를 보려면?</strong> 같은 Apple 계정에서 iCloud 동기화를 켜고 Mac에 Covel을 설치하세요.</p>
 <p><strong>노트를 잠그려면?</strong> 노트를 열고 메뉴에서 잠금을 누르세요. 처음에는 24자 복구 키가 나와요. 직접 저장해 두세요. 잠긴 노트는 Face ID나 기기 암호로 열어요. <strong>기기 인증과 복구 키를 모두 잃으면 저희를 포함해 누구도 열 수 없어요.</strong> 제목은 목록에 보여요. 키 관리: 계정 &gt; 잠긴 노트.</p>
 <p><strong>내보내기?</strong> 계정 &gt; 모든 메모 내보내기(파일 하나). 계정 &gt; 메모 가져오기로 다시 불러와요. 읽기 전용에서도 돼요.</p>
-<p><strong>지운 노트는?</strong> 최근 삭제된 항목에 30일간 있다가 완전히 지워져요. ::expire 노트는 기한이 지나면 거기로 가요.</p>
+<p><strong>지운 노트는?</strong> 최근 삭제된 항목에 30일간 있다가 완전히 지워져요. /expire 노트는 기한이 지나면 거기로 가요.</p>
 <p><strong>Mac에서 알림이 안 와요.</strong> 계정 &gt; 알림 &gt; 이 Mac에서 알림을 켜세요. iPhone과 Mac이 같이 울리지 않도록 기본은 꺼져 있어요. 시스템 설정에서 Covel 알림도 허용해 주세요.</p>
 <p><strong>알림이 안 왔어요.</strong> 설정 &gt; 알림 &gt; Covel이 켜져 있는지, 집중 모드가 막고 있지 않은지, 노트에 날짜나 시간이 있는지 확인하세요.</p>
-<p><strong>장소 검색이나 출발 알림이 안 돼요.</strong> Apple 지도를 써서 인터넷 연결이 필요해요. ::leave는 노트에 장소가 있고 위치(앱을 사용하는 동안)가 허용돼야 해요.</p>
+<p><strong>장소 검색이나 출발 알림이 안 돼요.</strong> Apple 지도를 써서 인터넷 연결이 필요해요. /leave는 노트에 장소가 있고 위치(앱을 사용하는 동안)가 허용돼야 해요.</p>
 <p><strong>음성이 인식되지 않아요.</strong> 설정 &gt; Covel에서 마이크와 음성 인식을 허용하세요. 음성 인식은 Apple이 처리하며 인터넷 연결이 필요할 수 있어요.</p>
 <h2 id="business">사업자 정보</h2>
 <ul><li>상호: Altude</li><li>대표자: 전바울</li><li>사업자등록번호: 773-28-01703</li><li>통신판매업 신고번호: {통신판매업 신고번호} ({신고 기관}) · <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=7732801703">사업자정보 확인</a></li><li>주소: {사업장 주소}</li><li>전화: {전화번호}</li><li>이메일: <a href="mailto:contact@altude.app">contact@altude.app</a></li><li>개인정보 보호책임자: 전바울</li><li>개인정보 처리방침: <a href="https://altude.github.io/covel-legal/">https://altude.github.io/covel-legal/</a></li></ul>
@@ -113,7 +113,7 @@ if(location.hash=='#business'&&l=='en'){var e=document.getElementById('business-
 <h2>Getting started</h2>
 <p><strong>How do I write a note?</strong> Tap the pencil button at the bottom, type a sentence such as "dentist tomorrow 3pm", and save. Covel sets the date, time and reminder and files the note. Tap anything it got wrong to fix it.</p>
 <p><strong>How do I write by voice?</strong> Long-press the pencil button and move to the mic. Allow Microphone and Speech Recognition. Pick the language in Account &gt; Capture &gt; Voice language.</p>
-<p><strong>What are :: commands?</strong> Type :: and a word in a note. ::flight (check-in and airport reminders), ::leave (a time-to-leave reminder from Apple Maps travel time; needs a place on the note), ::bill (monthly, 3 days before and on the day), ::meds (medicine times), ::park (photo of the pillar sign and where you parked), ::expire (the note deletes itself). Example: ::meds-{8am,9pm}.</p>
+<p><strong>What are :: commands?</strong> Type / and a word in a note. /flight (check-in and airport reminders), /leave (a time-to-leave reminder from Apple Maps travel time; needs a place on the note), /bill (monthly, 3 days before and on the day), /meds (medicine times), /park (photo of the pillar sign and where you parked), /expire (the note deletes itself). Example: /meds-{8am,9pm}.</p>
 <p><strong>Where is Account?</strong> The account button at the top right of Today or Library.</p>
 <h2>Subscription, free trial, purchases</h2>
 <p><strong>What do I get?</strong> Everything. There is no feature split. Start with a free trial, then continue at $14.99 a year or $1.99 a month, or pay $39.99 once for lifetime (no trial on lifetime). Prices vary by country. The trial length, trial end date and the price after it are shown on the purchase screen before you pay.</p>
@@ -128,10 +128,10 @@ if(location.hash=='#business'&&l=='en'){var e=document.getElementById('business-
 <p><strong>Same notes on my Mac?</strong> Turn on iCloud Sync with the same Apple Account and install Covel on the Mac.</p>
 <p><strong>How do I lock a note?</strong> Open the note, open its menu, tap Lock. The first time, Covel shows a 24-character recovery key. Save it yourself. Locked notes open with Face ID or your passcode. <strong>If you lose both device access and the recovery key, nobody, including us, can open those notes.</strong> Titles stay visible in lists. Manage keys: Account &gt; Locked Notes.</p>
 <p><strong>Export?</strong> Account &gt; Export All Notes (one file). Import it with Account &gt; Import Notes. Works in read-only mode too.</p>
-<p><strong>Deleted notes?</strong> They stay in Deleted Items for 30 days, then go for good. ::expire notes go there when time is up.</p>
+<p><strong>Deleted notes?</strong> They stay in Deleted Items for 30 days, then go for good. /expire notes go there when time is up.</p>
 <p><strong>No reminders on my Mac.</strong> Turn on Account &gt; Reminders &gt; Remind on this Mac. It is off by default so your phone and Mac do not both ring. Also allow notifications for Covel in System Settings.</p>
 <p><strong>A reminder did not arrive.</strong> Check Settings &gt; Notifications &gt; Covel is on, Focus is not silencing it, and the note has a date or time.</p>
-<p><strong>Place search or time-to-leave does nothing.</strong> They use Apple Maps and need a connection. ::leave also needs a place on the note and Location (While Using) allowed.</p>
+<p><strong>Place search or time-to-leave does nothing.</strong> They use Apple Maps and need a connection. /leave also needs a place on the note and Location (While Using) allowed.</p>
 <p><strong>Voice is not recognized.</strong> Allow Microphone and Speech Recognition in Settings &gt; Covel. Apple does the speech recognition, which may need a connection.</p>
 <h2 id="business-en">Business information</h2>
 <ul><li>Company: Altude</li><li>Representative: 전바울 (Jeon Baul)</li><li>Business registration no.: 773-28-01703</li><li>Mail-order business report no.: {통신판매업 신고번호} ({신고 기관}) · <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=7732801703">Verify on KFTC</a></li><li>Address: {사업장 주소}</li><li>Phone: {전화번호}</li><li>Email: <a href="mailto:contact@altude.app">contact@altude.app</a></li><li>Privacy officer: 전바울</li><li>Privacy Policy: <a href="https://altude.github.io/covel-legal/">https://altude.github.io/covel-legal/</a></li></ul>
